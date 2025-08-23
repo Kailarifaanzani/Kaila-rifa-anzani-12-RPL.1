@@ -1,0 +1,14 @@
+function isiBiodata() {
+  document.getElementById("nama").innerHTML = "Nama Lengkap: Kaila rifa anzani";
+  document.getElementById("kelas").innerHTML = "Kelas: XII RPL 1";
+  document.getElementById("tgl").innerHTML = "Tanggal Lahir: 24 oktober 2007";
+  document.getElementById("alamat").innerHTML = "Alamat: Jalan malaka 2";
+  document.getElementById("goldar").innerHTML = "Golongan Darah: O";
+  document.getElementById("nik").innerHTML = "NIK: 1282736464";
+  document.getElementById("agama").innerHTML = "Agama: Islam";
+  document.getElementById("status").innerHTML = "Status: Pelajar";
+  document.getElementById("sekolah").innerHTML =
+    "Nama Sekolah: SMK Media Karya";
+  document.getElementById("jurusan").innerHTML =
+    "Nama Jurusan: Rekayasa Perangkat Lunak";
+}
